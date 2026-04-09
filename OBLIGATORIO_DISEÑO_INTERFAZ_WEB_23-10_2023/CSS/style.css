@@ -1,0 +1,362 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{/*color del fondo, tamaño del fondo y fuente*/
+    background-color: whitesmoke;
+    width: 100%;
+    font-family: 'Mulish', sans-serif;
+}
+
+header figure img{/*tamaño del logo*/
+    width: 150px;
+}
+
+header{/*se centra el contenedor header, le agrego un padding y color de fondo*/
+    text-align: center;
+    background-color: rgb(64, 123, 249);
+}
+
+#menu {/*le pongo altura y padding al menu(es donde esta el nav ul li a)*/
+    height: 80px;
+    padding-top: 10px;    
+}
+
+nav ul li{/*ordeno los li uno al lado del otro con inline block y le pongo margin*/
+    display: inline-block;
+    margin: 10px;
+    
+}
+
+nav ul li a {
+    color: #FFE05D;
+    display: inline-block;
+    line-height: 50px;
+    text-decoration: none;
+    text-transform: lowercase;
+    letter-spacing: 3px;
+    border: 1px solid #FFE05D;
+    border-radius: 4px;
+    padding: 5px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+    text-shadow: 0 1px 1px rgb(19, 33, 65);
+}
+
+nav ul li a:hover{
+    box-shadow: 0 2px 1px #FFE05D;
+    border: 1px solid #FFE05D;
+}
+
+
+/* ------- SECCION 1 -------*/
+
+#seccion1 figure img{
+    display: block;/*esto es para que no quede un
+    borde blanco abajo de la imagen*/
+}
+
+#seccion1 figure{
+    border-top: 2px solid #FFE05D;
+    border-bottom: 2px solid #FFE05D;
+    margin: 0 auto;
+}
+
+#seccion1 figure img{
+    width: 100%;
+}
+
+#seccion1{/*forma de centrar el div con el texto que no conocia*/
+    position: relative;
+}
+
+#divS1{
+    width: 350px;
+    margin: 0 auto;
+    background-color: #ffe15d37;
+    border-radius: 10px;
+    padding: 15px;
+    font-weight: bold;
+    color: rgb(64, 123, 249);
+    box-shadow: 0 1px 4px;
+    position: absolute;/*forma de centrar el div con el texto que no conocia*/
+    top: 50%;/*forma de centrar el div con el texto que no conocia*/
+    left: 50%;/*forma de centrar el div con el texto que no conocia*/
+    transform: translate(-50%, -50%);/*forma de centrar el div con el texto que no conocia*/
+    text-align: center;/*forma de centrar el div con el texto que no conocia*/
+} 
+
+/*------- SECCION2 -------*/
+
+#masVendidos, #bigThree, #ofertaEsp, #contacto{
+    text-align: center;
+    font-size: 40px;
+    margin: 40px;
+    background-color: #FFE05D;
+    border-radius: 3px;
+    color: rgb(64, 123, 249);
+}
+
+#seccion2{
+    width: 1300px;
+    margin: 10px auto;
+    padding: 10px;
+    display: flex;
+}
+
+#seccion2 figure img{
+    width: 350px;
+    border-radius: 7px;
+    box-shadow: 0 5px 3px rgb(19, 33, 65);
+}
+
+#seccion2 article{
+    margin: 15px;
+    padding: 15px;
+}
+
+#seccion2 article:hover, #seccion3 article:hover{
+    box-shadow: 0 7px 3px #FFE05D;
+}
+
+#seccion2 article{
+    border-radius: 5px;
+    background-color: rgb(64, 123, 249);
+}
+
+#seccion2 h2, #seccion3 h2, #seccion4 h2{
+    margin: 7px;
+    padding-bottom: 5px;
+    color: white;
+    letter-spacing: 1px;
+    border-bottom: 2px solid #FFE05D;
+}
+
+#seccion2 p, #seccion3 p, #seccion4 p, label, span{
+    margin: 7px;
+    color: white;
+    letter-spacing: 1px;
+}
+
+#seccion2 a, #seccion3 a, #seccion4 a, #seccion5 #btnConfirmar{
+    background-color: #FFE05D;
+    border: 2px solid whitesmoke;
+    border-radius: 5px;
+    margin: 5px;
+    padding: 3px;
+    letter-spacing: 1px;
+    text-decoration: none;
+    font-weight: bold;
+    color: rgb(64, 123, 249);
+}
+
+#seccion2 a:hover,#seccion3 a:hover, #seccion4 a:hover, #seccion5 #btnConfirmar{
+    box-shadow: 0 2px 1px #FFE05D;
+    border: 1px solid #FFE05D;
+}
+
+/*------- SECCION 3 -------*/
+
+#seccion3{
+    width: 1300px;
+    margin: 0 auto;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+}
+
+#seccion3 article{
+    padding: 5px;
+    margin: 5px;
+    border-radius: 5px;
+    background-color: rgb(64, 123, 249);
+    grid-row: 1/4;
+}
+
+#seccion3 figure img{
+    width: 300px;
+    border-radius: 7px;
+    box-shadow: 0 5px 3px rgb(19, 33, 65);
+    display: block;
+    margin: 0 auto;
+}
+
+#seccion3 article a{
+    display: block;
+    text-align: center;
+}
+
+/*------- SECCION 4 -------*/
+
+#seccion4{
+    width: 1300px;
+    margin: 0 auto;
+    border-bottom: 2px solid #FFE05D;
+}
+
+#seccion4 h1{
+    color: white;
+}
+
+#seccion4 figure{
+    display: flex;
+    width: 50%;
+}
+
+#seccion4 h1, #seccion4 th, #seccion4 h2{
+    margin-top: 20px;
+    border-bottom: 2px solid #FFE05D;
+}
+
+#seccion4 img{
+    width: 95%
+}
+
+#seccion4 #divContenedor{
+    display: flex;
+    background-color: rgb(64, 123, 249);
+    border-top: 2px solid #FFE05D;
+    border-bottom: 2px solid #FFE05D;
+}
+
+#seccion4 table{
+    border: 2px solid #FFE05D;
+    margin-top: 50px;
+}
+
+#th1, #td2{
+    border-right: 2px solid #FFE05D;
+}
+
+#seccion4 th, #seccion4 td{
+    padding: 5px;
+}
+
+.tachado{
+    text-decoration: line-through;
+}
+
+#divCompra{
+    margin-top: 20px;
+}
+
+/*------- SECCION 4 MAS OFERTAS -------*/
+
+#seccion4 #masOfer{
+    text-align: center;
+    font-size: 15px;
+    margin-top: 20px;
+    background-color: #FFE05D;
+    border-radius: 3px;
+    color: rgb(64, 123, 249);
+}
+
+#s4masOfertas{
+    display: flex;
+    ;
+}
+
+#s4masOfertas figure img{
+    width: 150px;
+    border-radius: 3px;
+    margin: 5px;
+}
+
+#s4masOfertas article{
+    margin: 15px;
+    padding: 15px;
+    display: flex;
+    border-radius: 5px;
+    background-color: rgb(64, 123, 249);
+}
+
+#s4masOfertas article:hover, #seccion3 article:hover{
+    box-shadow: 0 7px 3px #FFE05D;
+}
+
+/*------- SECCION 5 -------*/
+
+form{
+    background-color: rgb(64, 123, 249);
+    width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    border-radius: 10px;
+}
+
+input, select, textarea{
+    display: flex;
+    padding: 7px;
+    border-radius: 5px;
+    border-color: #FFE05D;
+}
+
+textarea{
+    position: relative;
+    left: 40px;
+}
+
+#seccion5 #campoTexto{
+    padding: 30px;
+    padding-left: 20px;
+    position:relative;
+    left: 150px;
+    margin-top: 40px;
+}
+
+#btnConfirmar{
+    position: relative;
+    left: 425px;
+    top: 10px;
+}
+
+#check{
+    position: relative;
+    left: 100px;
+    bottom: 25px;
+}
+
+#check2{
+    position: relative;
+    left: 110px;
+    bottom: 25px;
+    bottom: 42px;
+}
+
+#parte1{
+    padding: 30px;
+    margin-top: 30px;
+}
+
+
+
+/*------- SECCION 6 -------*/
+
+footer{
+    margin-top: 200px;
+    background-color: rgb(64, 123, 249);
+    height: 150px;
+}
+
+footer h1{
+   text-align: center;
+}
+
+footer img{
+    margin: 10px;
+    margin-top: 50px;
+    width: 40px;
+    display: inline-block;
+}
+
+footer figure{
+    position: relative;
+    display: inline;
+    left: 860px;
+}
